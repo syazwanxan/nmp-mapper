@@ -1,0 +1,1550 @@
+[
+  {
+    "timestamp": "2026-04-11T07:56:20.276119+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 4,
+    "edge_count": 3,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T07:43:09.906864+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 5,
+    "edge_count": 4,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.65",
+        "label": "192.168.0.65",
+        "ip": "192.168.0.65",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T07:15:25.226668+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 5,
+    "edge_count": 4,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.6",
+        "label": "Aliyahs-iPad.local",
+        "ip": "192.168.0.6",
+        "mac": "a2:d3:53:2e:fe:59",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "Aliyahs-iPad.local",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T07:14:16.959094+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 5,
+    "edge_count": 4,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.6",
+        "label": "Aliyahs-iPad.local",
+        "ip": "192.168.0.6",
+        "mac": "a2:d3:53:2e:fe:59",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "Aliyahs-iPad.local",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T07:09:40.232634+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 5,
+    "edge_count": 4,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.6",
+        "label": "Aliyahs-iPad.local",
+        "ip": "192.168.0.6",
+        "mac": "a2:d3:53:2e:fe:59",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "Aliyahs-iPad.local",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T06:24:58.969927+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 5,
+    "edge_count": 4,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.6",
+        "label": "Aliyahs-iPad.local",
+        "ip": "192.168.0.6",
+        "mac": "a2:d3:53:2e:fe:59",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "Aliyahs-iPad.local",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T06:22:12.943009+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 4,
+    "edge_count": 3,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.6",
+        "label": "Aliyahs-iPad.local",
+        "ip": "192.168.0.6",
+        "mac": "a2:d3:53:2e:fe:59",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "Aliyahs-iPad.local",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T01:00:56.393724+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:59:27.170323+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:54:59.247673+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:50:04.226021+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 4,
+    "edge_count": 3,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.4",
+        "label": "192.168.0.4",
+        "ip": "192.168.0.4",
+        "mac": "9a:94:d0:aa:80:a5",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:49:17.014125+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 2,
+    "edge_count": 1,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:48:41.013766+00:00",
+    "network": "127.0.0.1/32",
+    "device_count": 1,
+    "edge_count": 0,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "127.0.0.1",
+        "label": "localhost",
+        "ip": "127.0.0.1",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "localhost",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:45:35.955512+00:00",
+    "network": "192.168.0.0/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "cdp_capable_devices": 0,
+        "cdp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:43:05.804859+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 4,
+    "edge_count": 3,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.133",
+        "label": "192.168.0.133",
+        "ip": "192.168.0.133",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:41:09.332045+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:39:58.180655+00:00",
+    "network": "192.168.0.0/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": false,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": false,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:39:15.290137+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:38:15.035070+00:00",
+    "network": "192.168.1.0/24",
+    "device_count": 0,
+    "edge_count": 0,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:36:52.307638+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:34:47.978837+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:33:56.263571+00:00",
+    "network": "192.168.0.0/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": false,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": false,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:31:15.269044+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 3,
+    "edge_count": 2,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:29:40.487681+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 4,
+    "edge_count": 3,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.6",
+        "label": "192.168.0.6",
+        "ip": "192.168.0.6",
+        "mac": "a2:d3:53:2e:fe:59",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-11T00:28:03.367555+00:00",
+    "network": "192.168.0.1/24",
+    "device_count": 5,
+    "edge_count": 4,
+    "mode": "inferred",
+    "snmp_enabled": true,
+    "devices": [
+      {
+        "id": "192.168.0.1",
+        "label": "_gateway",
+        "ip": "192.168.0.1",
+        "mac": "bc:22:28:52:e0:f4",
+        "vendor": "D-Link International",
+        "device_type": "router",
+        "source": "nmap",
+        "hostname": "_gateway",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.2",
+        "label": "192.168.0.2",
+        "ip": "192.168.0.2",
+        "mac": "4a:c2:c6:74:8a:89",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.6",
+        "label": "192.168.0.6",
+        "ip": "192.168.0.6",
+        "mac": "a2:d3:53:2e:fe:59",
+        "vendor": "Private or randomized MAC",
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.23",
+        "label": "XNMP",
+        "ip": "192.168.0.23",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "XNMP",
+        "snmp_responsive": false
+      },
+      {
+        "id": "192.168.0.222",
+        "label": "192.168.0.222",
+        "ip": "192.168.0.222",
+        "mac": null,
+        "vendor": null,
+        "device_type": "device",
+        "source": "nmap",
+        "hostname": "",
+        "snmp_responsive": false
+      }
+    ],
+    "metadata": {
+      "scanner": "nmap",
+      "snmp": {
+        "enabled": true,
+        "configured_communities": 1,
+        "package_available": true,
+        "responsive_devices": 0,
+        "lldp_capable_devices": 0,
+        "lldp_neighbors": 0,
+        "bridge_capable_devices": 0,
+        "bridge_mac_entries": 0
+      }
+    }
+  }
+]

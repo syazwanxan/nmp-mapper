@@ -1,0 +1,15 @@
+[Unit]
+Description=Py Network Mapper Xanderia
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=admin
+WorkingDirectory=/home/admin/xanderia-pro-ui
+ExecStart=/home/admin/xanderia-pro-ui/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

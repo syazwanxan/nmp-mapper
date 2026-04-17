@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Py Network Mapper Xanderia</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <p class="eyebrow">Py Network Mapper</p>
+          <h1>Xanderia</h1>
+        </div>
+
+        <section class="panel">
+          <h2>Scan Control</h2>
+          <label for="network-input">Subnet</label>
+          <input id="network-input" value="192.168.1.0/24" />
+          <label class="toggle-row" for="snmp-enabled">
+            <span>Enable SNMP</span>
+            <input id="snmp-enabled" type="checkbox" />
+          </label>
+          <label for="snmp-profile">SNMP profile</label>
+          <select id="snmp-profile"></select>
+          <label for="snmp-profile-name">Profile name</label>
+          <input id="snmp-profile-name" value="default-public" />
+          <label for="snmp-communities">SNMP communities</label>
+          <input id="snmp-communities" value="public" placeholder="public,private" />
+          <button id="save-profile-button" class="secondary">Save Profile</button>
+          <button id="scan-button">Scan Network</button>
+          <p id="scan-status" class="muted">Ready to scan your local network.</p>
+        </section>
+
+        <section class="panel">
+          <h2>Filters</h2>
+          <div class="chips" id="filter-chips">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="mobile">Mobile</button>
+            <button class="chip" data-filter="router">Router</button>
+            <button class="chip" data-filter="switch">Switch</button>
+            <button class="chip" data-filter="wifi">WiFi</button>
+            <button class="chip" data-filter="server">Server</button>
+            <button class="chip" data-filter="printer">Printer</button>
+            <button class="chip" data-filter="nas">NAS</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Discovered Nodes</h2>
+          <div id="device-list" class="device-list"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Reports</h2>
+          <div id="report-summary" class="report-summary">
+            <p>Total devices: 0</p>
+            <p>Topology links: 0</p>
+            <p>Scanner: idle</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>Recent Scans</h2>
+          <div id="history-list" class="history-list">
+            <p class="muted">No saved scans yet.</p>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>SNMP Test</h2>
+          <button id="snmp-test-button" class="secondary">Test Selected Profile</button>
+          <div id="snmp-test-summary" class="report-summary">
+            <p>No SNMP test run yet.</p>
+          </div>
+          <div id="snmp-test-list" class="history-list">
+            <p class="muted">Run a test to see which devices answer SNMP.</p>
+          </div>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <header class="toolbar">
+          <div>
+            <p class="eyebrow">Topology Workspace</p>
+            <h2>Network Topology Mapper</h2>
+          </div>
+          <div class="toolbar-actions">
+            <button id="refresh-button" class="secondary">Refresh</button>
+          </div>
+        </header>
+
+        <section class="canvas-card">
+          <div class="map-controls" aria-label="Topology zoom controls">
+            <button id="zoom-out-button" class="map-control-button secondary" type="button" aria-label="Zoom out">-</button>
+            <button id="fit-button" class="map-control-button secondary" type="button" aria-label="Fit topology">Fit</button>
+            <button id="zoom-in-button" class="map-control-button secondary" type="button" aria-label="Zoom in">+</button>
+            <div class="export-menu">
+              <button id="export-button" class="map-control-button secondary export-toggle" type="button" aria-label="Export topology" aria-haspopup="true" aria-expanded="false">Export</button>
+              <div id="export-menu-panel" class="export-menu-panel" hidden>
+                <button id="export-svg-button" class="export-option secondary" type="button">SVG</button>
+                <button id="export-jpg-button" class="export-option secondary" type="button">JPG</button>
+                <button id="export-pdf-button" class="export-option secondary" type="button">PDF</button>
+              </div>
+            </div>
+          </div>
+          <svg id="topology-canvas" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid meet"></svg>
+          <div id="empty-state" class="empty-state">
+            <h3>No topology yet</h3>
+            <p>Run a scan to discover devices and generate your first map.</p>
+          </div>
+        </section>
+
+        <section class="details-grid">
+          <article class="detail-card">
+            <h3>Selected Device</h3>
+            <div id="device-details" class="detail-body">
+              <p>Select a device from the map or sidebar.</p>
+            </div>
+          </article>
+          <article class="detail-card">
+            <h3>Scanner Notes</h3>
+            <div id="scanner-notes" class="detail-body">
+              <p>This first version uses `nmap` when available, and falls back to the local ARP cache when it is not.</p>
+            </div>
+          </article>
+          <article class="detail-card">
+            <h3>Inventory Snapshot</h3>
+            <div id="inventory-summary" class="detail-body">
+              <p>No inventory report loaded yet.</p>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
